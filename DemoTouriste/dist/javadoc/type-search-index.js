@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"demotouriste","l":"connect"},{"p":"demotouriste","l":"DemoTouriste"},{"p":"demotouriste","l":"JFrameTouriste"},{"p":"demotouriste","l":"TOURISTE"}];updateSearchResults();
